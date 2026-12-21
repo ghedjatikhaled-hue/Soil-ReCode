@@ -22,7 +22,7 @@ This is a **CPU-only, in silico** research workflow. It does not measure enzyme 
 
 This repository contains original analysis source code, not the complete frozen research archive. Some scripts depend on earlier-stage files, downloaded genomes, databases, model files or local executable paths. They are retained as original research entry points, rather than a newly tested standalone command-line package.
 
-See [reproducibility notes](docs/REPRODUCIBILITY.md) for prerequisites, workflow order and verification commands. The frozen evidence archive (including intermediate inputs and checksums) is intended for a separate archival deposit; no archive DOI is asserted here. A fresh end-to-end reconstruction from remote databases has not been established.
+See [reproducibility notes](docs/REPRODUCIBILITY.md) for prerequisites, workflow order and verification commands. The frozen evidence archive (including intermediate inputs and checksums) is publicly available on Zenodo, version 1.1.1: [10.5281/zenodo.25487860](https://doi.org/10.5281/zenodo.25487860). A fresh end-to-end reconstruction from remote databases has not been established.
 
 ## Source study and attribution
 
@@ -34,4 +34,4 @@ Research contributors: Ghedjati Khaled, Alinara Hawa and Chofa Khawla, École No
 
 Original software and original software documentation are provided under MIT (see `LICENSE` and `LICENSE-CODE.txt`). Third-party sequences, annotations, databases and software retain their own terms. Research data, derived tables, figures and the manuscript are not distributed here.
 
-Cite the software using [CITATION.cff](CITATION.cff), identifying the exact commit used. A versioned archival citation can be added when a deposit is published.
+Cite the software using [CITATION.cff](CITATION.cff), identifying the exact commit used. Cite the archived dataset as: Ghedjati, K., Alinara, H., & Chofa, K. (2026). Soil-ReCode: reproducibility data and code for a comparative audit of archived desert biocrust genomes (Version 1.1.1) [Dataset]. Zenodo. https://doi.org/10.5281/zenodo.25487860
