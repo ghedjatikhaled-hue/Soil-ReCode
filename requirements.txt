@@ -1,0 +1,7 @@
+numpy==2.5.5
+pandas==2.2.3
+scipy==1.17.0
+matplotlib==3.10.8
+biopython==1.89
+pyrodigal==3.7.1
+pyhmmer==0.12.3

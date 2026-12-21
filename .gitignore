@@ -1,0 +1,26 @@
+# Python and local environments
+__pycache__/
+*.py[cod]
+.venv/
+# Data and generated artifacts belong in a separate research archive
+*.csv
+*.tsv
+!SOURCE_SHA256SUMS.tsv
+*.faa
+*.fna
+*.fasta
+*.gbff
+*.gff
+*.gz
+*.zip
+*.hmm
+*.dmnd
+*.log
+*.deb
+*.pdf
+*.png
+*.eps
+*.docx
+vendor/
+inputs/
+.env

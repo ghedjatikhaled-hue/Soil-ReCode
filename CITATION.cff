@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this research software, cite it and identify the exact Git commit. Cite the separate versioned archival record when available."
+title: "Soil-ReCode: comparative audit of archived desert biocrust genomes"
+type: software
+authors:
+  - family-names: Ghedjati
+    given-names: Khaled
+    orcid: "https://orcid.org/0009-0008-2070-8862"
+  - family-names: Alinara
+    given-names: Hawa
+  - family-names: Chofa
+    given-names: Khawla
+repository-code: "https://github.com/ghedjatikhaled-hue/Soil-ReCode"
+license: MIT
