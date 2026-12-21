@@ -1,6 +1,6 @@
 # Rights and provenance
 
-The MIT license applies to the original Soil-ReCode analysis code and its associated original software documentation. It does not grant rights to third-party sequence records, annotations, software, databases or HMM profiles. No license is asserted in this repository for original derived tables or figures; these are omitted from the source-only distribution, pending appropriate archival and licensing arrangements.
+The MIT license applies to the original Soil-ReCode analysis code and its associated original software documentation. It does not grant rights to third-party sequence records, annotations, software, databases or HMM profiles. Original derived tables and figures are omitted from this source-only distribution. In the [Zenodo archive, version 1.1.1](https://doi.org/10.5281/zenodo.25487860), CC BY 4.0 applies only to original derived tables and figures for which the authors hold rights; MIT applies to the original software and software documentation. Third-party materials retain their source-specific terms and attribution.
 
 Primary source: Meier DV, Imminger S, Gillor O, Woebken D (2021). mSystems 6:e00786-20. https://doi.org/10.1128/mSystems.00786-20 (BioProject PRJEB36534).
 
